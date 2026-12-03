@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "CC-JEPA: Topological World Models with Local Layer-wise Learning"
+version: 3.2.0
+date-released: 2026-12-03
+authors:
+  - family-names: "Popov"
+    given-names: "Dmitrii"
+license: MIT
+repository-code: "https://github.com/Sazerex/cc-jepa-v3.2"
+abstract: >-
+  A hybrid neuro-symbolic reinforcement-learning agent (CC-JEPA) trained with local
+  layer-wise learning. It combines a Direct Feedback Alignment Inverse Dynamics encoder,
+  a bilinear Kolen-Pollack Feasibility Gate, and a tensorized wavefront reachability
+  graph in VRAM (CognitiveWaveGraph) for exact shortest-path planning. In 3D it re-adapts
+  to a rule shift in 164±38 episodes versus 572±394 for DQN+HER with backpropagation.
+keywords:
+  - local learning
+  - layer-wise learning
+  - world model
+  - topological planning
+  - feasibility gate
+  - inverse dynamics
+  - feedback alignment
+  - reinforcement learning
+
